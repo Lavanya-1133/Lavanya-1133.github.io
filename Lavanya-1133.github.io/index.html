@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07090d">
+<title>Lavanya Bhatnagar — Robotics &amp; Autonomous Systems</title>
+<meta name="description" content="Portfolio of Lavanya Bhatnagar, undergraduate researcher in Mechanical Engineering at IIT Indore, working on autonomous navigation, perception and embedded robotics.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<nav class="site-nav" id="siteNav">
+  <div class="wrap">
+    <a href="#top" class="mark">LB <strong>/</strong> PORTFOLIO</a>
+    <ul class="nav-links">
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#beyond">Beyond Tech</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-vignette"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="live-dot"></span> Personal Portfolio</div>
+      <h1>Lavanya<br>Bhatnagar</h1>
+      <p class="hero-rotor">Building <span class="rotor" id="rotor">autonomous navigation</span><span class="caret">_</span></p>
+      <p class="hero-role">Final-year undergraduate researcher working on autonomous navigation, perception and embedded robotics, across aerial and ground platforms. Bridging the gap between simulation and reality in autonomous systems.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn" href="assets/Resume_Lavanya_Bhatnagar.pdf" target="_blank" rel="noopener">Résumé</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+
+      <div class="hero-fields">
+        <div><div class="field-label">Institution</div><div class="field-value">IIT Indore</div></div>
+        <div><div class="field-label">Discipline</div><div class="field-value">Mechanical Engineering</div></div>
+        <div><div class="field-label">Education</div><div class="field-value">B.Tech., 2023–2027</div></div>
+        <div><div class="field-label">Profiles</div><div class="field-value"><a href="https://github.com/Lavanya-1133" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/lavanya-bhatnagar" target="_blank" rel="noopener">LinkedIn</a></div></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="portrait" id="portrait">
+        <div class="portrait-frame">
+          <img src="assets/portrait-header.jpg" alt="Lavanya Bhatnagar">
+          <span class="scanline"></span>
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+        </div>
+        <div class="hud hud-a"><span class="hud-k">VIO</span> <span class="hud-v ok">LOCK</span></div>
+        <div class="hud hud-b"><span class="hud-k">ALT</span> <span class="hud-v" data-tele="alt">42.0</span> m</div>
+        <div class="hud hud-c"><span class="hud-k">ROS 2</span> <span class="hud-v ok">ONLINE</span></div>
+      </div>
+    </div>
+  </div>
+  <a href="#profile" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Python</span><span>C / C++</span><span>ROS 2</span><span>PX4</span><span>Gazebo</span><span>OpenCV</span><span>YOLOv8</span><span>Jetson Orin Nano</span><span>Pixhawk</span><span>ESP32</span><span>Nav2</span><span>SLAM</span><span>LiDAR</span><span>DroneKit</span><span>MATLAB</span>
+    <span>Python</span><span>C / C++</span><span>ROS 2</span><span>PX4</span><span>Gazebo</span><span>OpenCV</span><span>YOLOv8</span><span>Jetson Orin Nano</span><span>Pixhawk</span><span>ESP32</span><span>Nav2</span><span>SLAM</span><span>LiDAR</span><span>DroneKit</span><span>MATLAB</span>
+  </div>
+</div>
+
+<main>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats reveal" aria-label="Highlights">
+    <div class="wrap stats-grid">
+      <div class="stat">
+        <div class="stat-num"><span class="count" data-to="32" data-suffix="nd">0</span></div>
+        <div class="stat-label">National rank · 600+ teams<br>NIDAR, MeitY</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num"><span class="count" data-to="3" data-suffix="rd">0</span></div>
+        <div class="stat-label">Bronze · Inter IIT Tech Meet 14.0<br>out of 23 IITs</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num"><span class="count" data-to="23.8" data-dec="1" data-suffix="s">0</span></div>
+        <div class="stat-label">PID settling time, down from 48.7 s<br>Precision landing</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num"><span class="count" data-prefix="±" data-to="10" data-suffix="cm">0</span></div>
+        <div class="stat-label">Shelf-alignment accuracy<br>Autonomous rover</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROFILE ============ -->
+  <section class="sheet reveal" id="profile">
+    <div class="wrap">
+      <div class="sheet-head"><span class="sheet-no">01</span><h2>Profile</h2></div>
+
+      <div class="profile-grid">
+        <figure class="profile-photo zoomable">
+          <img src="assets/profile-photo.jpg" alt="Lavanya Bhatnagar speaking at a technical session" loading="lazy">
+          <figcaption><span>Fig. 01</span> Hosting the Autonomy Workshop at IIT Indore</figcaption>
+        </figure>
+        <div class="profile-text">
+          <p>Lavanya Bhatnagar is an undergraduate researcher in Mechanical Engineering at the Indian Institute of Technology Indore, working at the intersection of autonomous navigation, perception and embedded hardware. Her work spans aerial and ground robotic platforms, with an emphasis on carrying algorithms validated in simulation through to field-deployable systems.</p>
+          <p>Her technical practice extends across the autonomy stack — from sensor fusion and real-time perception pipelines to flight-controller integration and embedded firmware — on platforms including the Pixhawk, NVIDIA Jetson Orin Nano and ESP32.</p>
+          <p>She favours rigorous validation over assumption: quantifying system performance through controlled experimentation, and documenting the trade-offs between accuracy, latency and onboard power constraints that shape any real deployment.</p>
+        </div>
+      </div>
+
+      <div class="focus-grid">
+        <div class="focus-item">
+          <svg class="focus-icon" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="22" class="fi-ring"/>
+            <circle cx="32" cy="32" r="12" class="fi-ring fi-ring-2"/>
+            <path d="M32 6v10M32 48v10M6 32h10M48 32h10" class="fi-tick"/>
+            <circle cx="32" cy="32" r="3" class="fi-dot"/>
+            <g class="fi-orbit"><circle cx="32" cy="10" r="3" class="fi-sat"/></g>
+          </svg>
+          <div class="field-label">Autonomous Systems</div>
+          <h3>Autonomous Navigation &amp; Control</h3>
+          <p>Navigation, motion planning and control for aerial and ground robots across ROS 2, PX4 and autonomous mobile platforms.</p>
+        </div>
+        <div class="focus-item">
+          <svg class="focus-icon" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M4 32s11-18 28-18 28 18 28 18-11 18-28 18S4 32 4 32z" class="fi-ring"/>
+            <circle cx="32" cy="32" r="9" class="fi-ring fi-ring-2"/>
+            <circle cx="32" cy="32" r="3.5" class="fi-dot"/>
+            <rect x="10" y="22" width="14" height="14" class="fi-box"/>
+          </svg>
+          <div class="field-label">Robot Perception</div>
+          <h3>Perception &amp; Computer Vision</h3>
+          <p>Visual perception, object detection, marker-based localisation and multi-sensor processing for autonomous decision-making.</p>
+        </div>
+        <div class="focus-item">
+          <svg class="focus-icon" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="16" y="16" width="32" height="32" rx="3" class="fi-ring"/>
+            <rect x="25" y="25" width="14" height="14" class="fi-ring fi-ring-2"/>
+            <path d="M22 16V6M32 16V6M42 16V6M22 58V48M32 58V48M42 58V48M16 22H6M16 32H6M16 42H6M58 22H48M58 32H48M58 42H48" class="fi-tick"/>
+            <circle cx="32" cy="32" r="2.5" class="fi-dot"/>
+          </svg>
+          <div class="field-label">Real-World Robotics</div>
+          <h3>Embedded &amp; Hardware Integration</h3>
+          <p>Deploying autonomy on embedded hardware, integrating sensors and flight controllers, and validating systems beyond simulation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="sheet reveal" id="experience">
+    <div class="wrap">
+      <div class="sheet-head"><span class="sheet-no">02</span><h2>Experience</h2></div>
+
+      <!-- Drishti -->
+      <article class="exp">
+        <div class="exp-media">
+          <div class="scene" id="sceneDrishti">
+            <svg viewBox="0 0 480 320" role="img" aria-label="Animated route of a medical-delivery drone from a hub to a village health centre">
+              <defs>
+                <pattern id="g1" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1"/></pattern>
+                <radialGradient id="glowA" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5ec8ff" stop-opacity=".35"/><stop offset="1" stop-color="#5ec8ff" stop-opacity="0"/></radialGradient>
+              </defs>
+              <rect width="480" height="320" fill="url(#g1)"/>
+              <!-- terrain contours -->
+              <path d="M0 270C80 240 140 290 230 262S400 250 480 280" class="contour"/>
+              <path d="M0 292C90 266 150 310 240 284S410 276 480 304" class="contour"/>
+              <path d="M0 40C70 60 130 20 220 44S380 70 480 40" class="contour"/>
+              <!-- hub -->
+              <g transform="translate(40 212)">
+                <circle cx="30" cy="30" r="44" fill="url(#glowA)"/>
+                <rect x="6" y="10" width="48" height="40" rx="4" class="bld"/>
+                <path d="M30 20v20M20 30h20" class="plus"/>
+              </g>
+              <text x="46" y="276" class="svg-label">HUB</text>
+              <!-- village -->
+              <g transform="translate(380 50)">
+                <circle cx="30" cy="22" r="40" fill="url(#glowA)"/>
+                <path d="M4 42V24l16-12 16 12v18z" class="bld"/>
+                <path d="M34 42V30l12-9 12 9v12z" class="bld"/>
+                <path d="M14 42V32h10v10" class="bld"/>
+                <path d="M28 8v-6h10l-3 3 3 3z" class="flag"/>
+              </g>
+              <text x="466" y="118" text-anchor="end" class="svg-label">VILLAGE HEALTH CENTRE</text>
+              <!-- route -->
+              <path id="routeA" d="M72 232 C 150 120, 250 270, 408 98" class="route"/>
+              <path d="M72 232 C 150 120, 250 270, 408 98" class="route-flow"/>
+              <!-- drone -->
+              <g>
+                <g class="drone-s">
+                  <path d="M-12 -4L12 4M-12 4L12 -4" class="arm"/>
+                  <circle cx="-12" cy="-4" r="5" class="rotor-d"/><circle cx="12" cy="-4" r="5" class="rotor-d"/>
+                  <circle cx="-12" cy="4" r="5" class="rotor-d"/><circle cx="12" cy="4" r="5" class="rotor-d"/>
+                  <rect x="-4" y="-3" width="8" height="6" rx="1.5" class="drone-body"/>
+                  <path d="M0 3v7" class="arm"/><rect x="-4" y="10" width="8" height="7" rx="1" class="payload"/>
+                </g>
+                <animateMotion dur="8s" repeatCount="indefinite" rotate="0" keyPoints="0;1;1" keyTimes="0;0.9;1" calcMode="linear"><mpath href="#routeA"/></animateMotion>
+              </g>
+            </svg>
+            <div class="scene-hud hud-left">
+              <div><span class="hud-k">ALT</span> <span class="hud-v" data-tele="alt2">38.4</span> m</div>
+              <div><span class="hud-k">GS</span> <span class="hud-v" data-tele="gs">11.2</span> m/s</div>
+              <div><span class="hud-k">BAT</span> <span class="hud-v" data-tele="bat">87</span> %</div>
+              <div><span class="hud-k">LINK</span> <span class="hud-v ok">TELEMETRY OK</span></div>
+            </div>
+            <div class="scene-tag">Medical delivery · simulated route</div>
+          </div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-when">May 2025 – Jul 2025</div>
+          <h3>Data-Driven Healthcare Innovations Intern</h3>
+          <div class="entry-org">IITI Drishti CPS Foundation, IIT Indore — Summer Internship</div>
+          <ul>
+            <li>Collaborated within a four-member team to engineer a drone prototype for medical delivery to remote village health centres, designing for constrained field conditions.</li>
+            <li>Developed, simulated and integrated real-time telemetry within an autonomous drone architecture built on a Pixhawk flight controller.</li>
+            <li>Designed and implemented a payload carrier, validating its robustness for remote healthcare delivery through hardware-in-the-loop testing.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Pixhawk</span><span class="tag">Telemetry</span><span class="tag">Payload design</span><span class="tag">HIL testing</span></div>
+        </div>
+      </article>
+
+      <!-- SURGE -->
+      <article class="exp exp-flip">
+        <div class="exp-media">
+          <div class="scene" id="sceneSurge">
+            <svg viewBox="0 0 480 320" role="img" aria-label="Animated UAV descending onto a moving platform carrying an ArUco marker">
+              <rect width="480" height="320" fill="url(#g1)"/>
+              <!-- sky guide lines -->
+              <path d="M0 60H480M0 120H480M0 180H480" class="guide"/>
+              <!-- ground -->
+              <rect x="0" y="262" width="480" height="58" class="ground"/>
+              <path d="M0 262H480" class="ground-line"/>
+              <!-- platform + marker (moving) -->
+              <g class="platform-move">
+                <rect x="160" y="246" width="160" height="16" rx="2" class="plat"/>
+                <circle cx="182" cy="268" r="7" class="wheel"/><circle cx="298" cy="268" r="7" class="wheel"/>
+                <g transform="translate(212 218)">
+                  <rect width="56" height="28" class="aruco-bg"/>
+                  <g class="aruco">
+                    <rect x="4"  y="3" width="9" height="6"/><rect x="22" y="3" width="9" height="6"/><rect x="40" y="3" width="9" height="6"/>
+                    <rect x="13" y="9" width="9" height="6"/><rect x="31" y="9" width="9" height="6"/>
+                    <rect x="4"  y="15" width="9" height="6"/><rect x="22" y="15" width="9" height="6"/><rect x="40" y="15" width="9" height="6"/>
+                    <rect x="13" y="21" width="9" height="5"/><rect x="31" y="21" width="9" height="5"/>
+                  </g>
+                </g>
+                <!-- reticle -->
+                <g class="reticle">
+                  <path d="M204 210v-8h8M276 210v-8h-8M204 250v8h8M276 250v8h-8"/>
+                </g>
+              </g>
+              <!-- drone (tracks platform, descends) -->
+              <g transform="translate(240 0)"><g class="drone-track">
+                <g class="drone-desc">
+                  <path d="M-22 -6L22 6M-22 6L22 -6" class="arm"/>
+                  <circle cx="-22" cy="-6" r="8" class="rotor-d"/><circle cx="22" cy="-6" r="8" class="rotor-d"/>
+                  <circle cx="-22" cy="6" r="8" class="rotor-d"/><circle cx="22" cy="6" r="8" class="rotor-d"/>
+                  <rect x="-8" y="-5" width="16" height="10" rx="2.5" class="drone-body"/>
+                  <path d="M0 5v9" class="arm"/><circle cx="0" cy="16" r="3" class="cam"/>
+                  <path d="M0 19L-30 70M0 19L30 70" class="fov"/>
+                </g>
+              </g></g>
+              <text x="14" y="26" class="svg-label">PRECISION LANDING · SITL → HIL</text>
+            </svg>
+            <div class="scene-hud">
+              <div><span class="hud-k">POSE</span> <span class="hud-v ok">ARUCO 6-DoF</span></div>
+              <div><span class="hud-k">CTRL</span> <span class="hud-v">PID / LQR</span></div>
+            </div>
+            <div class="scene-tag">Moving-platform landing · animated schematic</div>
+          </div>
+          <div class="bars" id="bars">
+            <div class="bar-row"><span class="field-label">PID — before</span><div class="bar"><i style="--w:100%"></i></div><b>48.7 s</b></div>
+            <div class="bar-row"><span class="field-label">PID — tuned</span><div class="bar bar-good"><i style="--w:48.9%"></i></div><b>23.8 s</b></div>
+            <div class="bar-row"><span class="field-label">LQR RMSE</span><div class="bar bar-amber"><i style="--w:24%"></i></div><b>0.97 m</b></div>
+          </div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-when">May 2026 – Jul 2026</div>
+          <h3>Research Intern — Precision Landing on a Moving Platform</h3>
+          <div class="entry-org">SURGE (Students-Undergraduate Research Graduate Excellence) Programme, IIT Kanpur</div>
+          <ul>
+            <li>Designed and implemented a vision-guided UAV precision-landing system (ROS2 Humble, PX4/Pixhawk, Gazebo SITL, Jetson Orin Nano) for autonomous descent onto static and moving platforms, as part of a research internship at IIT Kanpur's SMSS Lab under Prof. Bishakh Bhattacharya.</li>
+            <li>Built a real-time ArUco-based 6-DoF pose estimation pipeline (OpenCV solvePnP) with camera calibration and distortion correction, publishing relative-pose data over ROS2 for closed-loop guidance.</li>
+            <li>Modeled UAV plant dynamics and tuned PID and LQR controllers via systematic gain sweeps in simulation, reducing PID settling time from 48.7s to 23.8s and achieving RMSE as low as 0.97m with LQR.</li>
+            <li>Diagnosed and resolved hardware-in-the-loop integration issues (ROS2 QoS mismatches, sensor drift, frame-transform errors) during commissioning of a physical Holybro S500 quadrotor for closed-loop flight testing.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">ROS 2 Humble</span><span class="tag">PX4</span><span class="tag">ArUco / solvePnP</span><span class="tag">LQR</span><span class="tag">Holybro S500</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="sheet reveal" id="projects">
+    <div class="wrap">
+      <div class="sheet-head"><span class="sheet-no">03</span><h2>Projects</h2></div>
+      <p class="sheet-intro">Built independently, with peers, under faculty mentorship, and for national-level robotics competitions. Each card pairs the hardware with a live schematic of what the system is doing.</p>
+
+      <div class="project-list">
+
+        <!-- NIDAR -->
+        <article class="project">
+          <header class="project-head">
+            <span class="spec-card-id">P01</span>
+            <div class="project-title">
+              <h3>NIDAR — Coordinated Dual-Drone Perception System for Disaster Response</h3>
+              <div class="entry-org">Software &amp; Autonomy Lead · National Drone Competition (MeitY) · Sep – Dec 2025</div>
+            </div>
+            <span class="badge">32nd National Rank · 600+ Teams</span>
+          </header>
+          <div class="project-media">
+            <figure class="shot zoomable"><img src="assets/nidar.png" alt="NIDAR dual-drone perception system" loading="lazy"><span class="shot-tag">Hardware</span></figure>
+            <div class="viz"><canvas data-viz="nidar"></canvas><span class="shot-tag">Live schematic · detection + geotag</span></div>
+          </div>
+          <p class="objective">Real-time aerial perception for disaster response — onboard YOLO detection fused with GPS telemetry to geotag people and close the loop to drone behaviour.</p>
+          <div class="metrics">
+            <div><b>32nd</b><span>National rank</span></div>
+            <div><b>2</b><span>Coordinated drones</span></div>
+            <div><b>Orin Nano</b><span>Onboard inference</span></div>
+          </div>
+          <details class="more"><summary>Technical details</summary>
+            <ul>
+              <li>Developed a real-time aerial perception pipeline using YOLO-based object detection to reliably identify humans and relevant objects in outdoor, disaster-like environments.</li>
+              <li>Fused onboard camera feeds with GPS telemetry to enable vision-triggered geotagging of detected humans, supporting situational awareness.</li>
+              <li>Integrated and optimised the perception stack on an NVIDIA Jetson Orin Nano, balancing inference latency, detection accuracy and onboard power constraints.</li>
+              <li>Implemented a vision-to-action feedback loop in which perception outputs directly influenced drone behaviour, logging and mission context.</li>
+            </ul>
+          </details>
+          <div class="tag-row"><span class="tag">YOLOv8</span><span class="tag">Jetson Orin Nano</span><span class="tag">DroneKit</span><span class="tag">GPS Fusion</span><span class="tag">PX4</span></div>
+          <div class="spec-card-links"><a href="https://github.com/Lavanya-1133" target="_blank" rel="noopener">→ View Repository</a></div>
+        </article>
+
+        <!-- Rover -->
+        <article class="project">
+          <header class="project-head">
+            <span class="spec-card-id">P02</span>
+            <div class="project-title">
+              <h3>Autonomous Mobile Rover — Warehouse Inventory Management</h3>
+              <div class="entry-org">Inter IIT Tech Meet 14.0 · Eternal Company Problem Statement · Nov – Dec 2025</div>
+            </div>
+            <span class="badge">Bronze Medal — 3rd / 23 IITs</span>
+          </header>
+          <div class="project-media">
+            <figure class="shot zoomable"><img src="assets/autonomous_mobile_robot_collage.png" alt="Autonomous mobile rover" loading="lazy"><span class="shot-tag">Hardware</span></figure>
+            <div class="viz"><canvas data-viz="rover"></canvas><span class="shot-tag">Live schematic · LiDAR + Nav2</span></div>
+          </div>
+          <p class="objective">An autonomous ground robot that audits warehouse inventory — SLAM mapping, AMCL localisation and vertical QR scanning, monitored through a live web HMI.</p>
+          <div class="metrics">
+            <div><b>±10 cm</b><span>Shelf alignment</span></div>
+            <div><b>1.8 m</b><span>Vertical QR scan</span></div>
+            <div><b>3rd / 23</b><span>IITs · Bronze</span></div>
+          </div>
+          <details class="more"><summary>Technical details</summary>
+            <ul>
+              <li>Deployed an autonomous ground robot integrating SLAM-based mapping, AMCL localisation, autonomous navigation and vertical QR-based scanning up to 1.8&nbsp;m.</li>
+              <li>Implemented a ROS&nbsp;2 Nav2 pipeline with LiDAR–encoder fusion, custom costmap layers and inflation tuning, achieving ±10&nbsp;cm shelf-alignment accuracy in aisle-like environments.</li>
+              <li>Developed a hybrid obstacle-avoidance system fusing LiDAR-based global costmaps with ultrasonic local layers for low-height and dynamic obstacles.</li>
+              <li>Built a web-based HMI using rosbridge/WebSockets for live monitoring, manual overrides and structured inventory logging with robot pose metadata.</li>
+            </ul>
+          </details>
+          <div class="tag-row"><span class="tag">ROS 2 / Nav2</span><span class="tag">SLAM</span><span class="tag">AMCL</span><span class="tag">LiDAR Fusion</span><span class="tag">WebSockets</span></div>
+        </article>
+
+        <!-- IRoC-U -->
+        <article class="project">
+          <header class="project-head">
+            <span class="spec-card-id">P03</span>
+            <div class="project-title">
+              <h3>IRoC-U: Autonomous Rover Development</h3>
+              <div class="entry-org">ISRO Robotics Challenge (IRoC-U), U R Rao Satellite Centre (URSC) · Feb – Apr 2026</div>
+            </div>
+            <span class="badge badge-blue">ISRO · URSC</span>
+          </header>
+          <div class="project-media">
+            <figure class="shot zoomable"><img src="assets/IRoC.png" alt="IRoC-U autonomous rover" loading="lazy"><span class="shot-tag">Hardware</span></figure>
+            <div class="viz"><canvas data-viz="iroc"></canvas><span class="shot-tag">Live schematic · path planning</span></div>
+          </div>
+          <div class="videos">
+            <button class="video-card" data-yt="bjQbnZuzVOM" aria-label="Play system description video">
+              <img src="https://i.ytimg.com/vi/bjQbnZuzVOM/hqdefault.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+              <span class="play"></span><span class="video-label">System description</span>
+            </button>
+            <button class="video-card" data-yt="4eJyx6_sw70" aria-label="Play functionality demonstration video">
+              <img src="https://i.ytimg.com/vi/4eJyx6_sw70/hqdefault.jpg" alt="" loading="lazy" onerror="this.style.display='none'">
+              <span class="play"></span><span class="video-label">Functionality demo</span>
+            </button>
+            <a class="video-card video-drive" href="https://drive.google.com/file/d/1CMnFMzhNdXZIWMfaSzZpvwXoN434jsa4/view?usp=sharing" target="_blank" rel="noopener" aria-label="Open mission operation demonstration video">
+              <span class="play"></span><span class="video-label">Mission operation demo ↗</span>
+            </a>
+          </div>
+          <p class="objective">The full autonomy stack for a mobile rover — perception, localisation, path planning and closed-loop navigation — validated in simulation and field trials.</p>
+          <div class="metrics">
+            <div><b>ROS 2</b><span>Autonomy stack</span></div>
+            <div><b>3</b><span>Demo videos</span></div>
+            <div><b>Sim + Field</b><span>Validated</span></div>
+          </div>
+          <details class="more"><summary>Technical details</summary>
+            <ul>
+              <li>Developed the autonomy stack for a mobile rover, integrating perception, localisation, path planning and closed-loop navigation.</li>
+              <li>Implemented computer-vision and sensor-based perception pipelines for environmental understanding, target detection and navigation under real-world conditions.</li>
+              <li>Integrated and tested ROS 2 software with onboard hardware, debugging end-to-end communication and validating behaviours through simulation and field trials.</li>
+            </ul>
+          </details>
+          <div class="tag-row"><span class="tag">ROS 2</span><span class="tag">Computer Vision</span><span class="tag">Autonomous Navigation</span><span class="tag">Path Planning</span><span class="tag">Perception</span></div>
+        </article>
+
+        <!-- ATTIS -->
+        <article class="project">
+          <header class="project-head">
+            <span class="spec-card-id">P04</span>
+            <div class="project-title">
+              <h3>ATTIS — Acoustic Tracking and Target Identification System</h3>
+              <div class="entry-org">Instrumentation and Controls Project · Oct – Nov 2025</div>
+            </div>
+          </header>
+          <div class="project-media">
+            <figure class="shot zoomable"><img src="assets/ATTIS.png" alt="ATTIS acoustic tracking system" loading="lazy"><span class="shot-tag">Hardware</span></figure>
+            <div class="viz"><canvas data-viz="attis"></canvas><span class="shot-tag">Live schematic · direction of arrival</span></div>
+          </div>
+          <p class="objective">A three-microphone array that localises sound sources in real time on an ESP32 — DSP filtering, direction-of-arrival estimation and multi-threaded logging.</p>
+          <div class="metrics">
+            <div><b>3-mic</b><span>Array</span></div>
+            <div><b>DoA</b><span>Inter-mic delay</span></div>
+            <div><b>ESP32</b><span>Embedded</span></div>
+          </div>
+          <details class="more"><summary>Technical details</summary>
+            <ul>
+              <li>Built a three-microphone array pipeline with ESP32-based multi-channel acquisition, streaming synchronised data over serial with DSP filtering and frequency thresholding.</li>
+              <li>Devised direction-of-arrival estimation from inter-microphone signal differences, in a multi-threaded architecture for concurrent processing and logging.</li>
+              <li>Validated through controlled experiments, quantifying angular accuracy, range limits and noise sensitivity.</li>
+            </ul>
+          </details>
+          <div class="tag-row"><span class="tag">ESP32</span><span class="tag">DSP</span><span class="tag">C++</span><span class="tag">Direction of Arrival</span></div>
+        </article>
+
+        <!-- LifeBlink -->
+        <article class="project">
+          <header class="project-head">
+            <span class="spec-card-id">P05</span>
+            <div class="project-title">
+              <h3>LifeBlink — Smart Eyewear for the Speech-Impaired</h3>
+              <div class="entry-org">Faculty-guided project, Dr. Vibhor Pandhare, IIT Indore · Jan – Feb 2025</div>
+            </div>
+          </header>
+          <div class="project-media">
+            <figure class="shot zoomable"><img src="assets/Lifeblink_collage.png" alt="LifeBlink smart eyewear" loading="lazy"><span class="shot-tag">Hardware</span></figure>
+            <div class="viz"><canvas data-viz="lifeblink"></canvas><span class="shot-tag">Live schematic · PPG + EOG signals</span></div>
+          </div>
+          <p class="objective">Non-invasive smart eyewear for communication and health monitoring — PPG and EOG sensing with an on-device LSTM classifier and cloud integration.</p>
+          <div class="metrics">
+            <div><b>PPG + EOG</b><span>Sensing</span></div>
+            <div><b>LSTM</b><span>On ESP32</span></div>
+            <div><b>Cloud</b><span>Integrated</span></div>
+          </div>
+          <details class="more"><summary>Technical details</summary>
+            <ul>
+              <li>Designed non-invasive smart eyewear for communication and health monitoring in speech-impaired individuals.</li>
+              <li>Integrated PPG and EOG sensors for blood-pressure measurement and eye-blink / iris-direction detection.</li>
+              <li>Developed an LSTM-based classification model and deployed it on an ESP32 microcontroller with cloud integration.</li>
+            </ul>
+          </details>
+          <div class="tag-row"><span class="tag">PPG / EOG Sensing</span><span class="tag">LSTM</span><span class="tag">ESP32</span></div>
+          <div class="spec-card-links"><a href="https://github.com/Lavanya-1133" target="_blank" rel="noopener">→ View Repository</a></div>
+        </article>
+
+        <!-- BTP -->
+        <article class="project project-soon">
+          <header class="project-head">
+            <span class="spec-card-id">P06</span>
+            <div class="project-title">
+              <h3>B.Tech Project (BTP)</h3>
+              <div class="entry-org">Indian Institute of Technology Indore</div>
+            </div>
+            <span class="badge badge-blue">In progress</span>
+          </header>
+          <div class="project-media">
+            <div class="viz viz-wide"><canvas data-viz="btp"></canvas><span class="shot-tag">Details loading</span></div>
+          </div>
+          <p class="objective">Full write-up, media and results for the B.Tech Project are being added. Check back soon.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="sheet reveal" id="skills">
+    <div class="wrap">
+      <div class="sheet-head"><span class="sheet-no">04</span><h2>Technical Skills</h2></div>
+      <div class="skills-list">
+        <div class="skill-row"><div class="field-label">Programming</div><div class="skill-chips"><span class="chip">Python</span><span class="chip">C / C++</span><span class="chip">MATLAB</span></div></div>
+        <div class="skill-row"><div class="field-label">Frameworks &amp; Libraries</div><div class="skill-chips"><span class="chip">ROS 2</span><span class="chip">OpenCV</span><span class="chip">YOLOv8</span><span class="chip">DroneKit</span><span class="chip">TensorFlow*</span></div></div>
+        <div class="skill-row"><div class="field-label">Perception</div><div class="skill-chips"><span class="chip">Computer Vision</span><span class="chip">Sound Signal Processing</span><span class="chip">Point Cloud Processing</span></div></div>
+        <div class="skill-row"><div class="field-label">Simulation &amp; Modelling</div><div class="skill-chips"><span class="chip">Gazebo</span><span class="chip">PX4 / QGroundControl</span><span class="chip">Simulink*</span></div></div>
+        <div class="skill-row"><div class="field-label">Hardware &amp; Embedded</div><div class="skill-chips"><span class="chip">Arduino</span><span class="chip">Raspberry Pi</span><span class="chip">Teensy</span><span class="chip">Jetson Nano</span><span class="chip">ESP32</span><span class="chip">Sensor Fusion</span></div></div>
+        <div class="skill-row"><div class="field-label">Data Science &amp; ML</div><div class="skill-chips"><span class="chip">Machine Learning</span><span class="chip">Data Visualisation</span><span class="chip">EDA</span></div></div>
+        <div class="skill-row"><div class="field-label">Tools</div><div class="skill-chips"><span class="chip">Git &amp; GitHub</span><span class="chip">VS Code</span><span class="chip">Jupyter Notebook</span><span class="chip">Google Colab</span><span class="chip">Docker*</span></div></div>
+      </div>
+      <p class="skills-note">* Elementary proficiency</p>
+    </div>
+  </section>
+
+  <!-- ============ LEADERSHIP ============ -->
+  <section class="sheet reveal" id="leadership">
+    <div class="wrap">
+      <div class="sheet-head"><span class="sheet-no">05</span><h2>Leadership &amp; Positions of Responsibility</h2></div>
+      <div class="role-list">
+        <div class="role-row"><span class="role-ix">01</span><div><div class="role-title">Head of Autonomy</div><div class="role-org">Robotics Club, IIT Indore</div></div><span class="role-tag">Robotics</span><div class="role-when">Apr 2025 – Apr 2026</div></div>
+        <div class="role-row"><span class="role-ix">02</span><div><div class="role-title">Head, Classical Dance Group</div><div class="role-org">Dance Club, IIT Indore</div></div><span class="role-tag">Dance</span><div class="role-when">Apr 2025 – Apr 2026</div></div>
+        <div class="role-row"><span class="role-ix">03</span><div><div class="role-title">Head of Hospitality</div><div class="role-org">E-Summit, IIT Indore</div></div><span class="role-tag">Events</span><div class="role-when">Jul 2024 – Oct 2024</div></div>
+        <div class="role-row"><span class="role-ix">04</span><div><div class="role-title">Core Member</div><div class="role-org">Debating Society, IIT Indore</div></div><span class="role-tag">Debate</span><div class="role-when">Aug 2024 – May 2025</div></div>
+        <div class="role-row"><span class="role-ix">05</span><div><div class="role-title">USG Executive Board Member</div><div class="role-org">Model United Nations 8.0, IIT Indore</div></div><span class="role-tag">MUN</span><div class="role-when">May 2024 – Jan 2025</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section class="sheet reveal" id="achievements">
+    <div class="wrap">
+      <div class="sheet-head"><span class="sheet-no">06</span><h2>Achievements &amp; Technical Exposure</h2></div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-node tl-medal"><svg viewBox="0 0 24 24"><path d="M7 2l3 6M17 2l-3 6" class="tl-ribbon"/><circle cx="12" cy="15" r="6.5"/><path d="M12 11.5l1.1 2.3 2.5.3-1.8 1.7.5 2.5-2.3-1.2-2.3 1.2.5-2.5-1.8-1.7 2.5-.3z" class="tl-star"/></svg></span>
+          <div class="tl-year">2025</div>
+          <div><div class="achv-title">Bronze Medal — Inter IIT Tech Meet 14.0</div><div class="achv-desc">Autonomous Mobile Rover with Vertical Scanning &amp; Warehouse Inventory Management, Eternal Company problem statement — placed 3rd out of 23 IIT teams.</div></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-node"></span>
+          <div class="tl-year">2024</div>
+          <div><div class="achv-title">Pre-Finals Qualification — NXP Artificial Intelligence in Mobility (AIM)</div><div class="achv-desc">Noida.</div></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-node"></span>
+          <div class="tl-year">Jul 2025</div>
+          <div><div class="achv-title">AIR 2025 — Advances in Robotics Conference</div><div class="achv-desc">Attended technical talks, research presentations and industry sessions on autonomous systems, perception and robotic deployment.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BEYOND TECH ============ -->
+  <section class="sheet reveal" id="beyond">
+    <div class="wrap">
+      <div class="sheet-head"><span class="sheet-no">07</span><h2>Lavanya, Beyond Tech</h2></div>
+      <p class="sheet-intro">The other half of the story, away from the lab bench.</p>
+      <div class="beyond-grid">
+
+        <div class="beyond-card" data-theme="dance">
+          <div class="beyond-art">
+            <svg viewBox="0 0 240 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path class="rib r1" d="M0 70 C 40 20, 80 120, 120 70 S 200 20, 240 70"/>
+              <path class="rib r2" d="M0 80 C 40 30, 80 130, 120 80 S 200 30, 240 80"/>
+              <path class="rib r3" d="M0 60 C 40 10, 80 110, 120 60 S 200 10, 240 60"/>
+            </svg>
+          </div>
+          <h3>Dance</h3><p class="soon">Coming soon<span>.</span><span>.</span><span>.</span></p>
+        </div>
+
+        <div class="beyond-card" data-theme="music">
+          <div class="beyond-art">
+            <div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <h3>Music</h3><p class="soon">Coming soon<span>.</span><span>.</span><span>.</span></p>
+        </div>
+
+        <div class="beyond-card" data-theme="art">
+          <div class="beyond-art">
+            <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+          </div>
+          <h3>Art</h3><p class="soon">Coming soon<span>.</span><span>.</span><span>.</span></p>
+        </div>
+
+        <div class="beyond-card" data-theme="events">
+          <div class="beyond-art">
+            <div class="beam bm1"></div><div class="beam bm2"></div><div class="beam bm3"></div>
+            <div class="spark s1"></div><div class="spark s2"></div><div class="spark s3"></div><div class="spark s4"></div><div class="spark s5"></div>
+          </div>
+          <h3>Events</h3><p class="soon">Coming soon<span>.</span><span>.</span><span>.</span></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ CONTACT ============ -->
+<footer class="contact-block" id="contact">
+  <div class="wrap">
+    <div class="contact-inner">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+      <h2>Get in touch</h2>
+      <p>Open to research collaborations, internships and competition teams working on autonomous systems and robotics. The fields below reach me directly.</p>
+      <div class="contact-fields">
+        <div><div class="field-label">Email</div><a href="mailto:connect.lavanya.b@gmail.com">connect.lavanya.b@gmail.com</a></div>
+        <div><div class="field-label">Institute Email</div><a href="mailto:me230003035@iiti.ac.in">me230003035@iiti.ac.in</a></div>
+        <div><div class="field-label">Phone</div><span>+91-9294881510</span></div>
+        <div><div class="field-label">LinkedIn</div><a href="https://linkedin.com/in/lavanya-bhatnagar" target="_blank" rel="noopener">linkedin.com/in/lavanya-bhatnagar</a></div>
+        <div><div class="field-label">GitHub</div><a href="https://github.com/Lavanya-1133" target="_blank" rel="noopener">github.com/Lavanya-1133</a></div>
+        <div><div class="field-label">Résumé</div><a href="assets/Resume_Lavanya_Bhatnagar.pdf" target="_blank" rel="noopener">Download PDF</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="site-footer">Prepared by Lavanya Bhatnagar · Last revised 2026</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <img alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -4,6 +4,12 @@ Personal portfolio showcasing my work in **robotics, autonomous systems, compute
 
 I am a final-year Mechanical Engineering undergraduate at the **Indian Institute of Technology Indore (IIT Indore)**, interested in developing autonomous aerial and ground robotic systems and bridging the gap between simulation and real-world deployment.
 
+
+## Website
+
+**Live Portfolio:**  
+https://lavanya-1133.github.io
+
 ## Portfolio
 
 The website highlights my:
@@ -43,10 +49,6 @@ Some of the projects featured in the portfolio include:
 - **Multi-Robot Mapping**
 - **LifeBlink Smart Eyewear**
 
-## Website
-
-**Live Portfolio:**  
-https://lavanya-1133.github.io
 
 ## Repository Structure
 

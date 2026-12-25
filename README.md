@@ -7,4 +7,4 @@ Personal portfolio. Plain HTML, CSS and JavaScript, no build step, served by Git
 - `script.js`: hero drone simulation, scroll animations, timeline filter, video players, Kathak bells
 - `assets/media/video`, `assets/media/img`: web-sized media
 
-To preview: run `python3 -m http.server` here and open http://localhost:8000
+
